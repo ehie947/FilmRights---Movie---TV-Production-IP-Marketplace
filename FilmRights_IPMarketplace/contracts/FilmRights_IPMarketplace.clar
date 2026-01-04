@@ -65,7 +65,6 @@
     extension-count: uint
   }
 )
-
 ;; Rights Ownership (full ownership transfers)
 (define-map rights-ownership
   { ip-id: uint }
