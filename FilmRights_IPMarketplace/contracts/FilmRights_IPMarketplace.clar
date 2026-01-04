@@ -367,7 +367,6 @@
     (ok option-id)
   )
 )
-
 ;; Exercise option (convert to full purchase)
 (define-public (exercise-option (option-id uint) (current-timestamp uint))
   (let
