@@ -77,7 +77,6 @@
     sublicense-allowed: bool
   }
 )
-
 ;; Production Projects
 (define-map productions
   { production-id: uint }
