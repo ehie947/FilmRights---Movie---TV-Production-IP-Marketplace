@@ -497,7 +497,6 @@
     (ok production-id)
   )
 )
-
 ;; Add production credit
 (define-public (add-production-credit
     (production-id uint)
