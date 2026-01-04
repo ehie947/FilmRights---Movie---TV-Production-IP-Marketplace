@@ -228,7 +228,6 @@
 )
 
 ;; Public Functions
-
 ;; Register as creator/producer
 (define-public (register-creator 
     (display-name (string-ascii 50))
