@@ -605,7 +605,6 @@
     (ok true)
   )
 )
-
 ;; Update production status
 (define-public (update-production-status
     (production-id uint)
