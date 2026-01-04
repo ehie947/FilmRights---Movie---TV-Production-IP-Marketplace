@@ -464,7 +464,6 @@
     (ok true)
   )
 )
-
 ;; Create production project
 (define-public (create-production
     (ip-id uint)
