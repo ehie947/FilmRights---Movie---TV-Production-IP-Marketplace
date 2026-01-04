@@ -129,7 +129,6 @@
     executed: bool
   }
 )
-
 ;; Creator Profiles
 (define-map creators
   { creator: principal }
