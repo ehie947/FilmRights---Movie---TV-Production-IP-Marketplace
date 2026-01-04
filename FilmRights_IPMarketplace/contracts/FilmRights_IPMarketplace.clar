@@ -549,7 +549,6 @@
     (ok true)
   )
 )
-
 ;; Distribute production revenue
 (define-public (distribute-revenue
     (production-id uint)
